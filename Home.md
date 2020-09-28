@@ -21,3 +21,5 @@ To increase the number of nuclei considered in a single analysis, a method was i
 
 * Generate projection after nuclei filtering 
 
+* Crop from coordinates
+
