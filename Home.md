@@ -1,13 +1,6 @@
 # Table of content 
 
-[Abstract](Home#Abstract)
-
-[How to install NucleusJ2.0](Home#How-to-install-NucleusJ2.0)
-
-[List of main fonctions available](Home#List-of-main-fonctions-available )
-
-[List of additional fonctions](Home#List-of-additional-fonctions)
-
+[[_TOC_]]
 
 # Abstract 
 
