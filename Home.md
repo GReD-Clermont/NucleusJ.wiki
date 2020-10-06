@@ -6,7 +6,7 @@
 
 [List of main fonctions available](Home#List of main fonctions available )
 
-[List of additional fonctions](Home#List of additional fonctions)
+[List of additional fonctions](Home#-List-of-additional-fonctions)
 
 
 # Abstract 
