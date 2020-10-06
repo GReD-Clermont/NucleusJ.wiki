@@ -2,11 +2,11 @@
 
 [Abstract](Home#Abstract)
 
-[How to install NucleusJ2.0](Home#How to install NucleusJ2.0)
+[How to install NucleusJ2.0](Home#How-to-install-NucleusJ2.0)
 
-[List of main fonctions available](Home#List of main fonctions available )
+[List of main fonctions available](Home#List-of-main-fonctions-available )
 
-[List of additional fonctions](#List-of-additional-fonctions)
+[List of additional fonctions](Home#List-of-additional-fonctions)
 
 
 # Abstract 
