@@ -9,7 +9,8 @@ To increase the number of nuclei considered in a single analysis, a method was i
 
 # List of main fonctions available :
 
-* Autoctop 
+* Autoctop : process rely on a simple Otsu threshold method to isolate object from wide-field image, filter can work 
+ with specific threshold or connected component. More details [here]( https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Autocrop) 
 
 * Nuclei segmentation 
 
