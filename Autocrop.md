@@ -6,11 +6,27 @@ To extract large numbers of nuclei from a wide-field image, we have designed a p
 
 ## Running autocrop
 
-First select Autocrop NucleusJ 2 in the plugin menu :
-<div align="center">
-[NUCLEUSJ2-PLUGIN-MENU_CUT](uploads/e1362ab2773fd2e13cae0aaaf6f1a5fa/NUCLEUSJ2-PLUGIN-MENU_CUT.png)
+First click on Autocrop NucleusJ 2 in NucleusJ2.0 plugin menu :
 
-</div>!
+<div align="center">
+
+![NUCLEUSJ2-PLUGIN-MENU_CUT](uploads/e1362ab2773fd2e13cae0aaaf6f1a5fa/NUCLEUSJ2-PLUGIN-MENU_CUT.png)
+
+</div>
+
+Then chose folder containing 1 or several images to crop as input and an output folder in the following window :
+
+<div align="center">
+
+![Autocrop_window](uploads/c48791bb9a20a91da7ebb00b3c583b51/Autocrop_window.png)
+
+</div>
+
+## Autocrop results 
+
+
+
+
 ## List of available parameters
 
 | Parameter name   | Default value | Value type | Corresponding number in user interface | Description 
