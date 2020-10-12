@@ -85,3 +85,11 @@ If you are using a special parameter configuration you can use a config file. Yo
 <div align="center">
 ![Segmentation_config_file_PPT](uploads/7977fbf5713e2aadb8c6c133e3639e7f/Segmentation_config_file_PPT.png)
 </div>
+
+Config file is text file containing 1 parameter per line composed of ParameterName:ParameterValue. In this example here we want to modify minimum and maximum volume size object to detect :
+
+<div align="center">
+![config_file_example](uploads/644059b488dedac4d1cad4ae3f9e9f59/config_file_example.png)
+</div>
+
+[Back home](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Home)
