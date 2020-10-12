@@ -24,10 +24,52 @@ Then chose folder containing 1 or several images to crop as input and an output 
 
 ## Autocrop results 
 
+After cropping you will obtain in 3 folders and 1 results file :
 
+<div align="center">
+![results_folder](uploads/f69d015113141929e74858f872927df1/results_folder.png)
+</div>
 
+* coordinates folder contain 1 text file per image analyzed. It contains 3D crop position relative to input image and a summarize of the analyze : 
+
+<div align="center">
+![Coordinates_file_exemple_PPT](uploads/26ead7b220c2d54e0a3ea63de99a59bc/Coordinates_file_exemple_PPT.png)
+</div>
+
+* nuclei folder contain 1 file per crop obtain with the structure name InputImageName_CropNumber_ChannelNumber. Exemple : RawImage_0_C0.tif
+
+* zprojection folder contain 1 voxel max projection per input image with the structure name InputImageName_projection. We draw on this projection crop boxes and numbers corresponding, exemple : 
+
+<div align="center">
+![zprojection_exemple_PPT](uploads/0885509e6053b661a4728a2e8cf0e589/zprojection_exemple_PPT.png)
+</div>
+
+* result_Autocrop_Analyse.csv contain a summarize of analyzed images (number of crop per image , OTSU threshold used ...) exemple : 
+
+ <div align="center">
+![result_autocrop_analyse_PPT](uploads/e330482c549ec5cf568fb35b451926d8/result_autocrop_analyse_PPT.png)
+</div>
 
 ## List of available parameters
+
+By default there is a list of parameters defined (see next table). You can modify this parameter in graphical interface : 
+
+<div align="center">
+
+![Autocrop_parameters_interface_PPT](uploads/f8ee460ba36838aa284b12c7e6a2f949/Autocrop_parameters_interface_PPT.png)
+
+</div>
+
+In the new window you can modify parameters : 
+
+<div align="center">
+
+![AUTOCROP-PARAMETERS-WINDOW](uploads/6861d6c3cf0c073cde3eaa6b72f88033/AUTOCROP-PARAMETERS-WINDOW.png)
+
+</div>
+
+
+
 
 | Parameter name   | Default value | Value type | Corresponding number in user interface | Description 
 | ---              | ---           | ---        | ---         | ---
@@ -45,14 +87,20 @@ Then chose folder containing 1 or several images to crop as input and an output 
 |ycal| 1| Double| 12 | Y calibration value
 |zcal| 1| Double| 13 | Z calibration value
 
+
+
+If you are using a special parameter configuration you can use a config file. You can select you config file before analyze : 
+
 <div align="center">
-
-![AUTOCROP-PARAMETERS-WINDOW](uploads/6861d6c3cf0c073cde3eaa6b72f88033/AUTOCROP-PARAMETERS-WINDOW.png)
-
+![Autocrop_config_file_selection_window_PTT](uploads/7d1e1f2b533940b4f28994e548a515dd/Autocrop_config_file_selection_window_PTT.png)
 </div>
 
-## Examples  
 
+Config file is text file containing 1 parameter per line composed of ParameterName:ParameterValue. In this example here we want to modify the x y boxes size of crop and the minimal OTSU threshold to detect object : 
+
+<div align="center">
+![config_file_exemple](uploads/f7ce033026b4470df64bc02393e28f1f/config_file_exemple.png)
+</div>
 
 
 [Back home](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Home)
