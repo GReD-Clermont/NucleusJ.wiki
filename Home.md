@@ -14,9 +14,14 @@ To increase the number of nuclei considered in a single analysis, a method was i
 
 You can download NucleusJ2.0 [jar](https://gitlab.com/api/v4/projects/19044962/packages/maven/burp/NucleusJ_2/1.1.0/NucleusJ_2-1.1.0.jar) . There is 2 ways to use it : 
 
-* Installation and use from fiji/imageJ : download the jar file and install it in fiji/imageJ plugin folder (more details [here](https://imagejdocu.tudor.lu/howto/plugins/how_to_install_a_plugin) ).
+* Use NucleusJ2 with an graphical interface through [fiji](https://fiji.sc)/[imageJ](https://imagej.nih.gov/ij/download.html) : download the jar file and install it in fiji/imageJ plugin folder (more details [here](https://imagejdocu.tudor.lu/howto/plugins/how_to_install_a_plugin)).
 
-* Use Command Line Interface : all NucleusJ2.0 process are available in command line mode. More details for use it and available parameters [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Command-Line-Interface).
+* Use Command Line Interface (CLI) : all NucleusJ2.0 process are available in command line mode. More details for use it and available parameters [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Command-Line-Interface).
+
+# Before starting
+
+Most of of functionalities of NucleusJ2 are informatics resource consuming (depending on your image input of course) . We recommend to have at least **8Go of RAM**. 
+If you want to use NucleusJ2 as fiji/imageJ plugin , you most increase default memory value (more information [here](https://imagej.nih.gov/ij/docs/install/linux.html))
 
 
 # List of main fonctions available 
