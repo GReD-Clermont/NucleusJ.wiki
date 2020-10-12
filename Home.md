@@ -29,7 +29,7 @@ If you want to use NucleusJ2 as fiji/imageJ plugin , you most increase default m
 * Autoctop : process rely on a simple Otsu threshold method to isolate object from wide-field image, filter can work 
  with specific threshold or connected component. More details method and utilisation [here]( https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Autocrop).
 
-* Nucleus segmentation : method to segment nucleus isolate in a single image. The method use a OTSU threshold [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Nucleus-segmentation]
+* Nucleus segmentation : method to segment nucleus isolate in a single image. We use a OTSU threshold and a Gift-wrapping method to segment nucleus, more details [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Nucleus-segmentation)
 
 * Chromocenter segmentation 
 
