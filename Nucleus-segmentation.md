@@ -7,7 +7,7 @@
 NucleusJ a simple and user-friendly ImageJ plugin dedicated to the characterisation of nuclear morphology and chromatin organisation in 3D. NucleusJ quantifies parameters including shape and size of nuclei as well as intranuclear objects and their position within the nucleus. This documentation describes characteristics sorted by the nuclear segmentation step of NucleuJ 2.0. 19 characteristics are produced and listed in this documentation. The documentation explain how to launch the plugin, how to call the input dataset and produce output files. Parameters of the plugin are scalable through a configuration file (config file).
 NucleusJ 2.0 includes two different segmentation methods hereafter named Otsu modified method and gift-wrapping method.
 
-# Running nucleus segmentation 
+# Running nucleus segmentation (default parameters)
 
 First click on Segmentaion NucleusJ 2 in NucleusJ2.0 plugin menu :
 
@@ -22,9 +22,7 @@ Then chose folder containing 1 or several images of nucleus you want to segment 
 
 
 <div align="center">
-
 ![Segmentation_windows](uploads/d2a574751f718057164a48c030e4aae0/Segmentation_windows.png)
-
 </div>
 
 And finaly click on start to run the segmentation analysis
@@ -58,3 +56,32 @@ In addition of the segmented images you will obtain in the 2 folders a file name
 |MedianIntensityBackground | Median voxel intensity of background
 |ImageSize| Number of voxel
 |OTSUThreshold | OTSU threshold use to segment image
+
+
+# List of available parameters
+
+By default there is a list of parameters defined (see next table). You can modify this parameter in graphical interface :
+
+<div align="center">
+![Segmentation_parameters_PPT](uploads/b77b3786c6e2d6f0570418c23abf9536/Segmentation_parameters_PPT.png)
+</div>
+
+In the new window you can modify parameters :
+<div align="center">
+![Segmentation_windows_parameters_PPT](uploads/0fd65ec3cba15a3d165588357448879e/Segmentation_windows_parameters_PPT.png)
+</div>
+
+Description of different parameters you can modify : 
+
+| Parameter name   | Default value | Value type | Corresponding number in user interface | Description 
+| ---              | ---           | ---        | ---         | ---
+|minVolumeNucleus|1|Int|True|Minimum volume of detected object
+|maxVolumeNucleus|3000000|Int|True|Maximum volume of detected object
+|xcal|1|Double|True|X calibration value
+|ycal|1|Double|True|Y calibration value
+|zcal|1|Double|True|Z calibration value
+
+If you are using a special parameter configuration you can use a config file. You can select you config file before analyze :
+<div align="center">
+![Segmentation_config_file_PPT](uploads/7977fbf5713e2aadb8c6c133e3639e7f/Segmentation_config_file_PPT.png)
+</div>
