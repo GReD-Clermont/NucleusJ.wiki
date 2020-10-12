@@ -1,0 +1,60 @@
+# Table of content 
+
+[[_TOC_]]
+
+# Description
+
+NucleusJ a simple and user-friendly ImageJ plugin dedicated to the characterisation of nuclear morphology and chromatin organisation in 3D. NucleusJ quantifies parameters including shape and size of nuclei as well as intranuclear objects and their position within the nucleus. This documentation describes characteristics sorted by the nuclear segmentation step of NucleuJ 2.0. 19 characteristics are produced and listed in this documentation. The documentation explain how to launch the plugin, how to call the input dataset and produce output files. Parameters of the plugin are scalable through a configuration file (config file).
+NucleusJ 2.0 includes two different segmentation methods hereafter named Otsu modified method and gift-wrapping method.
+
+# Running nucleus segmentation 
+
+First click on Segmentaion NucleusJ 2 in NucleusJ2.0 plugin menu :
+
+
+<div align="center">
+
+![NUCLEUSJ2-PLUGIN-MENU_CUT](uploads/e1362ab2773fd2e13cae0aaaf6f1a5fa/NUCLEUSJ2-PLUGIN-MENU_CUT.png)
+
+</div>
+
+Then chose folder containing 1 or several images of nucleus you want to segment as input folder and an output folder in the following window :
+
+
+<div align="center">
+
+![Segmentation_windows](uploads/d2a574751f718057164a48c030e4aae0/Segmentation_windows.png)
+
+</div>
+
+And finaly click on start to run the segmentation analysis
+
+# Segmentation results
+
+You the obtain in the output folder selected 2 folders : 
+
+* OTSU folder containing images segmented by OTSU threshold method, in 8bits
+
+* GIFT folder containing images segmented by Gift-wrapping method
+
+In addition of the segmented images you will obtain in the 2 folders a file name result_Segmentation_Analyse.csv. This tabulated file contain computed parameters useful for morphological nuclear description. Here the list of parameters :
+
+| Parameter name   | Description 
+| ---              | ---           
+|NucleusFileName |Nucleus image file name 
+|Volume | Volume of segmented object (sum of white voxels)
+|Flatness | Compute by ratio between major and minor axis of the segmented object
+|Elongation| Compute by ratio between major and medium axis of the object
+|Sphericity| Compute by ratio between surface area and volume 
+|Esr |Equivalent spherical radius, estimate radius compute from the volume  
+|SurfaceArea| Segmented object surface area 
+|MeanIntensityNucleus| Mean voxels intensity of segmented image
+ |MeanIntensityBackground| Mean intensity of the background 
+|StandardDeviation| Standard deviation of the segmented object intensity
+|MinIntensity| Minimum voxel intensity of the segmented object
+|MaxIntensity| Maximum voxel intensity of the segmented object
+|MedianIntensityImage | Median voxel intensity of raw image
+|MedianIntensityNucleus | Median voxel intensity of segmented object
+|MedianIntensityBackground | Median voxel intensity of background
+|ImageSize| Number of voxel
+|OTSUThreshold | OTSU threshold use to segment image
