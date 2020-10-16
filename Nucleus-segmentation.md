@@ -75,11 +75,12 @@ Description of different parameters you can modify :
 
 | Parameter name   | Default value | Value type | Corresponding number in user interface | Description 
 | ---              | ---           | ---        | ---         | ---
-|minVolumeNucleus|1|Int|True|Minimum volume of detected object
-|maxVolumeNucleus|3000000|Int|True|Maximum volume of detected object
-|xcal|1|Double|True|X calibration value
-|ycal|1|Double|True|Y calibration value
-|zcal|1|Double|True|Z calibration value
+|minVolumeNucleus|1|Int|1|Minimum volume of detected object
+|maxVolumeNucleus|3000000|Int|2|Maximum volume of detected object
+|Gift wrapping|True|Boolean|3|Gift wrapping activation
+|xcal|1|Double|4|X calibration value
+|ycal|1|Double|5|Y calibration value
+|zcal|1|Double|6|Z calibration value
 
 If you are using a special parameter configuration you can use a config file. You can select you config file before analyze :
 <div align="center">
