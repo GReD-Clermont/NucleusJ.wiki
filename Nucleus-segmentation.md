@@ -35,16 +35,16 @@ Results are composed of two folder :
 
 * GIFT folder containing images segmented by Gift-wrapping method
 
-In addition of the segmented images in the 2 folders a file name result_Segmentation_Analyse.csv is generated. This tabulated file contain computed parameters useful for morphological nuclear description. Here follows the list of parameters:
+In addition to the segmented images in the 2 folders a file name result_Segmentation_Analyse.csv is generated. This tabulated file contains the computed parameters useful for morphological nuclear description. Here follows the list of parameters:
 
 | Parameter name   | Description 
 | ---              | ---           
 |NucleusFileName |Nucleus image file name 
 |Volume | Volume of segmented object (sum of white voxels)
-|Flatness | Compute by ratio between major and minor axis of the segmented object
-|Elongation| Compute by ratio between major and medium axis of the object
-|Sphericity| Compute by ratio between surface area and volume 
-|Esr |Equivalent spherical radius, estimate radius compute from the volume  
+|Flatness | Computed by ratio between major and minor axes of the segmented object
+|Elongation| Computed by ratio between major and medium axes of the object
+|Sphericity| Computed by ratio between surface area and volume 
+|Esr |Equivalent spherical radius, estimated radius computed from the volume  
 |SurfaceArea| Segmented object surface area 
 |MeanIntensityNucleus| Mean voxels intensity of segmented image
  |MeanIntensityBackground| Mean intensity of the background 
@@ -55,7 +55,7 @@ In addition of the segmented images in the 2 folders a file name result_Segmenta
 |MedianIntensityNucleus | Median voxel intensity of segmented object
 |MedianIntensityBackground | Median voxel intensity of background
 |ImageSize| Number of voxel
-|OTSUThreshold | OTSU threshold use to segment image
+|OTSUThreshold | OTSU threshold used to segment the image
 
 
 # List of available parameters
@@ -66,7 +66,7 @@ By default there is a list of parameters defined (see next table). Example of pa
 ![Segmentation_parameters_PPT](uploads/b77b3786c6e2d6f0570418c23abf9536/Segmentation_parameters_PPT.png)
 </div>
 
-The following window show how modify parameters :
+The following window show how edit parameters :
 <div align="center">
 ![Segmentation_windows_parameters_PPT](uploads/0fd65ec3cba15a3d165588357448879e/Segmentation_windows_parameters_PPT.png)
 </div>
