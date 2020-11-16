@@ -77,7 +77,7 @@ Description of different parameters you can modify :
 | ---              | ---           | ---        | ---         | ---
 |minVolumeNucleus|1|Int|1|Minimum volume of detected object
 |maxVolumeNucleus|3000000|Int|2|Maximum volume of detected object
-|Gift wrapping|True|Boolean|3|Gift wrapping activation
+|GiftWrapping|True|Boolean|3|Gift wrapping activation
 |xcal|1|Double|4|X calibration value
 |ycal|1|Double|5|Y calibration value
 |zcal|1|Double|6|Z calibration value
