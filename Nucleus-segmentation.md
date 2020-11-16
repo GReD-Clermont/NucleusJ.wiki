@@ -4,7 +4,7 @@
 
 # Description
 
-NucleusJ a simple and user-friendly ImageJ plugin dedicated to the characterisation of nuclear morphology and chromatin organisation in 3D. NucleusJ quantifies parameters including shape and size of nuclei as well as intranuclear objects and their position within the nucleus. This documentation describes characteristics sorted by the nuclear segmentation step of NucleuJ 2.0. 19 characteristics are produced and listed in this documentation. The documentation explain how to launch the plugin, how to call the input dataset and produce output files. Parameters of the plugin are scalable through a configuration file (config file).
+NucleusJ a simple and user-friendly ImageJ plugin dedicated to the characterisation of nuclear morphology and chromatin organisation in 3D. NucleusJ quantifies parameters including shape and size of nuclei as well as intranuclear objects and their position within the nucleus. This documentation describes characteristics sorted by the nuclear segmentation step of NucleuJ 2.0. 19 characteristics are produced and listed in this documentation. The documentation explains how to launch the plugin, how to call the input dataset and how to produce the output files. Parameters of the plugin are scalable through a configuration file (config file).
 NucleusJ 2.0 includes two different segmentation methods hereafter named Otsu modified method and gift-wrapping method.
 
 # Running nucleus segmentation (default parameters)
@@ -18,24 +18,24 @@ First click on Segmentaion NucleusJ 2 in NucleusJ2.0 plugin menu :
 
 </div>
 
-Then chose folder containing 1 or several images of nucleus you want to segment as input folder and an output folder in the following window :
+Then choose folder containing one or several images of nucleus you want to segment as input folder and an output folder in the following window :
 
 
 <div align="center">
 ![Segmentation_windows](uploads/d2a574751f718057164a48c030e4aae0/Segmentation_windows.png)
 </div>
 
-And finaly click on start to run the segmentation analysis
+And finally click on start to run the segmentation analysis
 
 # Segmentation results
 
-You the obtain in the output folder selected 2 folders : 
+Results are composed of two folder : 
 
-* OTSU folder containing images segmented by OTSU threshold method, in 8bits
+* Otsu folder containing images segmented by OTSU threshold method, in 8bits
 
 * GIFT folder containing images segmented by Gift-wrapping method
 
-In addition of the segmented images you will obtain in the 2 folders a file name result_Segmentation_Analyse.csv. This tabulated file contain computed parameters useful for morphological nuclear description. Here the list of parameters :
+In addition of the segmented images in the 2 folders a file name result_Segmentation_Analyse.csv is generated. This tabulated file contain computed parameters useful for morphological nuclear description. Here follows the list of parameters:
 
 | Parameter name   | Description 
 | ---              | ---           
@@ -60,18 +60,18 @@ In addition of the segmented images you will obtain in the 2 folders a file name
 
 # List of available parameters
 
-By default there is a list of parameters defined (see next table). You can modify this parameter in graphical interface :
+By default there is a list of parameters defined (see next table). Example of parameters modification in graphical interface :
 
 <div align="center">
 ![Segmentation_parameters_PPT](uploads/b77b3786c6e2d6f0570418c23abf9536/Segmentation_parameters_PPT.png)
 </div>
 
-In the new window you can modify parameters :
+The following window show how modify parameters :
 <div align="center">
 ![Segmentation_windows_parameters_PPT](uploads/0fd65ec3cba15a3d165588357448879e/Segmentation_windows_parameters_PPT.png)
 </div>
 
-Description of different parameters you can modify : 
+Description of the editable parameters: 
 
 | Parameter name   | Default value | Value type | Corresponding number in user interface | Description 
 | ---              | ---           | ---        | ---         | ---
@@ -82,12 +82,12 @@ Description of different parameters you can modify :
 |ycal|1|Double|5|Y calibration value
 |zcal|1|Double|6|Z calibration value
 
-If you are using a special parameter configuration you can use a config file. You can select you config file before analyze :
+If a special parameter configuration is needed/necessary, a config file can be used. A config file can be selected before analyzing :
 <div align="center">
 ![Segmentation_config_file_PPT](uploads/7977fbf5713e2aadb8c6c133e3639e7f/Segmentation_config_file_PPT.png)
 </div>
 
-Config file is text file containing 1 parameter per line composed of ParameterName:ParameterValue. In this example here we want to modify minimum and maximum volume size object to detect :
+Config file is text file containing 1 parameter per line composed of ParameterName:ParameterValue.In this example, the minimum and maximum volume size detected object are modified :
 
 <div align="center">
 ![config_file_example](uploads/644059b488dedac4d1cad4ae3f9e9f59/config_file_example.png)
