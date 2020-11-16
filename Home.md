@@ -20,16 +20,16 @@ You can download NucleusJ2.0 [jar](https://gitlab.com/api/v4/projects/19044962/p
 
 # Before starting
 
-Most of of functionalities of NucleusJ2 are informatics resource consuming (depending on your image input of course) . We recommend to have at least **8Go of RAM**. 
-If you want to use NucleusJ2 as fiji/imageJ plugin , you most increase default memory value (more information [here](https://imagej.nih.gov/ij/docs/install/linux.html))
+Most of of functionalities of NucleusJ2 are computationally expensive (depending on your image input of course) . We recommend to have at least **8Go of RAM**. 
+If you want to use NucleusJ2 as fiji/imageJ plugin , you must increase default memory value (more information [here](https://imagej.nih.gov/ij/docs/install/linux.html))
 
 
 # List of main fonctions available 
 
-* Autoctop : process rely on a simple Otsu threshold method to isolate object from wide-field image, filter can work 
- with specific threshold or connected component. More details method and utilisation [here]( https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Autocrop).
+* Autoctop : process that relies on a simple Otsu threshold method to isolate object from wide-field image, filters 
+ with specific threshold or connected component.More details on the method and use [here]( https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Autocrop).
 
-* Nucleus segmentation : method to segment nucleus isolate in a single image. We use a OTSU threshold and a Gift-wrapping method to segment nucleus, more details [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Nucleus-segmentation)
+* Nucleus segmentation : method to segment nucleus isolated in a single image. We use a Otsu threshold and a Gift-wrapping method to segment nuclei, more details [here](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Nucleus-segmentation)
 
 * Chromocenter segmentation 
 
