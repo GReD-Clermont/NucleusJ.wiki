@@ -12,7 +12,7 @@ To increase the number of nuclei considered in a single analysis, a method was i
 
 # How to install NucleusJ2.0 
 
-You can download NucleusJ2.0 [jar](https://gitlab.com/api/v4/projects/19044962/packages/maven/burp/NucleusJ_2/1.1.0/NucleusJ_2-1.1.0.jar) . There is 2 ways to use it : 
+You can download NucleusJ2.0 [jar](https://gitlab.com/api/v4/projects/19044962/packages/maven/burp/NucleusJ_2/1.1.0/NucleusJ_2-1.2.0.jar) . There is 2 ways to use it : 
 
 * Use NucleusJ2 with an graphical interface through [fiji](https://fiji.sc)/[imageJ](https://imagej.nih.gov/ij/download.html) : download the jar file and install it in fiji/imageJ plugin folder (more details [here](https://imagejdocu.tudor.lu/howto/plugins/how_to_install_a_plugin)).
 
