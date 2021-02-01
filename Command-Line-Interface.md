@@ -4,6 +4,7 @@ To list available options run *java -jar NucleusJ_2-x.x.x.jar -h* or *java -jar 
 
 
 
+
 usage: NucleusJ2.0 CLI :
  -a,--action <arg>     Action available:
                        autocrop : crop wide field images
