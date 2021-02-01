@@ -56,6 +56,6 @@ java -jar NucleusJ_2-1.1.0.jar  -omero -action segmentation -input path/to/input
 
 ```
 
-
+[Back home](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Home)
 
 
