@@ -1,6 +1,6 @@
 NucleusJ2.0 is developed to work in command line. Methods are detailed [autocrop](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Autocrop) and [nucleus segmentation](https://gitlab.com/DesTristus/NucleusJ2.0/-/wikis/Nucleus-segmentation).
 To list available options run **java -jar NucleusJ_2-x.x.x.jar -h** or **java -jar NucleusJ_2-x.x.x.jar -help** : 
-
+```
 usage: NucleusJ2.0 CLI :
  -a,--action <arg>     Action available:
                        autocrop : crop wide field images
@@ -25,6 +25,7 @@ usage: NucleusJ2.0 CLI :
 
 Command line example : 
 java -jar NucleusJ_2-1.1.0.jar  -action segmentation -input path/to/input/folder/ -output path/to/output/folder/ 
+```
 
 
 
