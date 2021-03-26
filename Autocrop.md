@@ -82,7 +82,7 @@ Description of the editable parameters :
 |channelToComputeThreshold|0|Int|7|Channel number used to compute OTSU threshold (Channel 1 is 0 etc)
 |slicesOTSUcomputing|0|Int|8|Slice start used to compute OTSU threshold
 |boxesPercentSurfaceToFilter|50|Int|9|Surface percent of boxes to groups them
-|boxesRegroupement|1|boolean|0/1|Activation of boxes regroupement
+|boxesRegroupement|true|boolean|true/false|Activation of boxes regroupement
 |xcal| 1| Double| 11 | X calibration value
 |ycal| 1| Double| 12 | Y calibration value
 |zcal| 1| Double| 13 | Z calibration value
